@@ -1,0 +1,13 @@
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E008] Not Found Error: C:\Users\emman\Developer\scalaVscode\src\test\scala\stringCalculatorSpec.scala:11:11 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m11 |[0m        sc.add([31m"2"[0m)[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m   |[0m        ^^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m        value add is not a member of StringCalculator[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E008] Not Found Error: C:\Users\emman\Developer\scalaVscode\src\test\scala\stringCalculatorSpec.scala:15:11 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m15 |[0m        sc.add([31m"3, 8"[0m)[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m   |[0m        ^^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m        value add is not a member of StringCalculator[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E008] Not Found Error: C:\Users\emman\Developer\scalaVscode\src\test\scala\stringCalculatorSpec.scala:19:11 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m19 |[0m        sc.add([31m"4, 2\n3"[0m)[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m   |[0m        ^^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0m        value add is not a member of StringCalculator[0m
+[0m[[0m[31merror[0m] [0m[0mthree errors found[0m
