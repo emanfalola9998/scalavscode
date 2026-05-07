@@ -1,13 +1,9 @@
-[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E008] Not Found Error: C:\Users\emman\Developer\scalaVscode\src\test\scala\stringCalculatorSpec.scala:11:11 [0m[0m[0m
-[0m[[0m[31merror[0m] [0m[0m[31m11 |[0m        sc.add([31m"2"[0m)[0m
-[0m[[0m[31merror[0m] [0m[0m[31m[31m   |[0m        ^^^^^^[0m[0m
-[0m[[0m[31merror[0m] [0m[0m[31m   |[0m        value add is not a member of StringCalculator[0m
-[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E008] Not Found Error: C:\Users\emman\Developer\scalaVscode\src\test\scala\stringCalculatorSpec.scala:15:11 [0m[0m[0m
-[0m[[0m[31merror[0m] [0m[0m[31m15 |[0m        sc.add([31m"3, 8"[0m)[0m
-[0m[[0m[31merror[0m] [0m[0m[31m[31m   |[0m        ^^^^^^[0m[0m
-[0m[[0m[31merror[0m] [0m[0m[31m   |[0m        value add is not a member of StringCalculator[0m
-[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E008] Not Found Error: C:\Users\emman\Developer\scalaVscode\src\test\scala\stringCalculatorSpec.scala:19:11 [0m[0m[0m
-[0m[[0m[31merror[0m] [0m[0m[31m19 |[0m        sc.add([31m"4, 2\n3"[0m)[0m
-[0m[[0m[31merror[0m] [0m[0m[31m[31m   |[0m        ^^^^^^[0m[0m
-[0m[[0m[31merror[0m] [0m[0m[31m   |[0m        value add is not a member of StringCalculator[0m
-[0m[[0m[31merror[0m] [0m[0mthree errors found[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E172] Type Error: /home/emmanuel-falola/Documents/scalavscode/src/test/scala/stringCalculatorSpec.scala:9:32 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m9 |[0m        file.add([31m"3"[0m) shouldBe [31m3[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m  |[0m                                ^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m  |[0mValues of types Either[Throwable, Int] and Int cannot be compared with == or !=[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E172] Type Error: /home/emmanuel-falola/Documents/scalavscode/src/test/scala/stringCalculatorSpec.scala:13:36 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m13 |[0m        file.add([31m"-1, 4"[0m) shouldBe [31m0[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m   |[0m                                    ^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m   |[0mValues of types Either[Throwable, Int] and Int cannot be compared with == or !=[0m
+[0m[[0m[31merror[0m] [0m[0mtwo errors found[0m

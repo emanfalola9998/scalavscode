@@ -1,17 +1,31 @@
-[0m[[0m[0mdebug[0m] [0m[0mPackaging C:\Users\emman\Developer\scalaVscode\target\scala-3.4.2\scalavscode_3-0.1.0-SNAPSHOT.jar ...[0m
+[0m[[0m[0mdebug[0m] [0m[0mPackaging /home/emmanuel-falola/Documents/scalavscode/target/scala-3.4.2/scalavscode_3-0.1.0-SNAPSHOT.jar ...[0m
 [0m[[0m[0mdebug[0m] [0m[0mInput file mappings:[0m
-[0m[[0m[0mdebug[0m] [0m[0m	File.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\emman\Developer\scalaVscode\target\scala-3.4.2\classes\File.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	File.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\emman\Developer\scalaVscode\target\scala-3.4.2\classes\File.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Practice.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\emman\Developer\scalaVscode\target\scala-3.4.2\classes\Practice.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	Practice.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\emman\Developer\scalaVscode\target\scala-3.4.2\classes\Practice.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	running$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\emman\Developer\scalaVscode\target\scala-3.4.2\classes\running$.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	running.class[0m
-[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\emman\Developer\scalaVscode\target\scala-3.4.2\classes\running.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	File$Shape.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/emmanuel-falola/Documents/scalavscode/target/scala-3.4.2/classes/File$Shape.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	File$Rectangle$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/emmanuel-falola/Documents/scalavscode/target/scala-3.4.2/classes/File$Rectangle$.class[0m
 [0m[[0m[0mdebug[0m] [0m[0m	running.tasty[0m
-[0m[[0m[0mdebug[0m] [0m[0m	  C:\Users\emman\Developer\scalaVscode\target\scala-3.4.2\classes\running.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/emmanuel-falola/Documents/scalavscode/target/scala-3.4.2/classes/running.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	File$Rectangle.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/emmanuel-falola/Documents/scalavscode/target/scala-3.4.2/classes/File$Rectangle.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	File$Triangle.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/emmanuel-falola/Documents/scalavscode/target/scala-3.4.2/classes/File$Triangle.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	File$Circle$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/emmanuel-falola/Documents/scalavscode/target/scala-3.4.2/classes/File$Circle$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	File.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/emmanuel-falola/Documents/scalavscode/target/scala-3.4.2/classes/File.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Practice.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/emmanuel-falola/Documents/scalavscode/target/scala-3.4.2/classes/Practice.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	File.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/emmanuel-falola/Documents/scalavscode/target/scala-3.4.2/classes/File.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	Practice.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/emmanuel-falola/Documents/scalavscode/target/scala-3.4.2/classes/Practice.tasty[0m
+[0m[[0m[0mdebug[0m] [0m[0m	running$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/emmanuel-falola/Documents/scalavscode/target/scala-3.4.2/classes/running$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	File$Triangle$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/emmanuel-falola/Documents/scalavscode/target/scala-3.4.2/classes/File$Triangle$.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	File$Circle.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/emmanuel-falola/Documents/scalavscode/target/scala-3.4.2/classes/File$Circle.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	running.class[0m
+[0m[[0m[0mdebug[0m] [0m[0m	  /home/emmanuel-falola/Documents/scalavscode/target/scala-3.4.2/classes/running.class[0m
 [0m[[0m[0mdebug[0m] [0m[0mDone packaging.[0m

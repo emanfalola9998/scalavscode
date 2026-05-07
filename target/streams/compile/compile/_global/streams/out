@@ -1,8 +1,7 @@
-[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E007] Type Mismatch Error: C:\Users\emman\Developer\scalaVscode\src\main\scala\file.scala:47:16 [0m[0m[0m
-[0m[[0m[31merror[0m] [0m[0m[31m47 |[0m        } [33myield[0m list[0m
-[0m[[0m[31merror[0m] [0m[0m[31m[31m   |[0m                ^^^^[0m[0m
-[0m[[0m[31merror[0m] [0m[0m[31m   |[0m                Found:    (list : List[Int])[0m
-[0m[[0m[31merror[0m] [0m[0m[31m   |[0m                Required: Int[0m
-[0m[[0m[31merror[0m] [0m[0m[31m   |[0m[0m
-[0m[[0m[31merror[0m] [0m[0m[31m   |[0m longer explanation available when compiling with `-explain`[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m-- [E050] Type Error: /home/emmanuel-falola/Documents/scalavscode/src/main/scala/file.scala:213:36 [0m[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m213 |[0m          [33mif[0m (numList.filter(_ < [31m0[0m).length() > [31m0[0m){[0m
+[0m[[0m[31merror[0m] [0m[0m[31m[31m    |[0m              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m              [33mmethod[0m [35mlength[0m in [33mclass[0m [35mList[0m does not take parameters[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m[0m
+[0m[[0m[31merror[0m] [0m[0m[31m    |[0m longer explanation available when compiling with `-explain`[0m
 [0m[[0m[31merror[0m] [0m[0mone error found[0m
